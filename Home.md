@@ -23,4 +23,10 @@ by Fedor Vakhnenko, Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
 
 [Требования к системе](wiki/SRS)
 
-[System Feature «Structure»](wiki/SRS/#st)
+* [System Feature «Structure»](wiki/SRS/#Structure)
+
+* [System Feature «Interface»](wiki/SRS/#Interface)
+
+* [System Feature «Authorization»](wiki/SRS/#Authorization)
+
+* [System Feature «Encrypt/Unencrypt»](wiki/SRS/#Encrypt/Unencrypt)
