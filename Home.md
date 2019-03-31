@@ -23,6 +23,4 @@ by Fedor Vakhnenko, Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
 
 [Требования к системе](wiki/SRS)
 
-[System Feature «Structure»][st]
-
-[st]: wiki/SRS
+[System Feature «Structure»](wiki/SRS/#st)
