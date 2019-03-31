@@ -20,3 +20,5 @@ by Fedor Vakhnenko, Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
 
 ### Параллельная обработка данных
 Один из видов обработки информации, когда несколько операций выполняются одновременно при помощи разделения данных между несколькими процессорами.
+
+[Требования к системе](https://github.com/pi17v-groupdynamics/DinamschikiRepository.wiki.git)
