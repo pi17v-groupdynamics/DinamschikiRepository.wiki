@@ -22,3 +22,7 @@ by Fedor Vakhnenko, Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
 Один из видов обработки информации, когда несколько операций выполняются одновременно при помощи разделения данных между несколькими процессорами.
 
 [Требования к системе](wiki/SRS)
+
+[System Feature «Structure»][st]
+
+[st]: wiki/SRS
