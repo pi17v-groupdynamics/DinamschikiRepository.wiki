@@ -1,5 +1,5 @@
 # 3.	System Features (FR)
-## 3.1	System Feature «Structure» [3.1	System Feature «Structure»][]
+## 3.1	System Feature «Structure»
 ### 3.1.1	Description and Priority
 * Продукт должен состоять из одного модуля (RichelieuCipher.exe), который должен запускаться на персональных компьютерах с операционной системой Windows 8 и выше.
 
