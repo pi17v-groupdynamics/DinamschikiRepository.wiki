@@ -1,5 +1,5 @@
 # RichelieuCipher
-by Fedor Vakhnenko, Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
+by [Fedor Vakhnenko](wiki/Fedor_Vakhnenko), Dmitry Dimitryuk, Artyom Lebedkin and Alexander Kaplyukhin
 
 ## Техническое задание
 Шифровка и дешифровка сообщений и файлов с помощью криптосистемы Ришелье. Ключ шифрования («решетка с прорезями») должен формироваться в программе с использованием генератора псевдослучайных чисел. Предусмотреть возможность импорта и экспорта ключей из файлов.
